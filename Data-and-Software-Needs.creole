@@ -1,9 +1,3 @@
-Data formats and metadata -- what standard data formats are relevant to your workflow? What types of metadata will be important to incorporate into your analyses?
-
-Major software tools and/or pipelines -- provide names and brief descriptions of the major software tools you anticipate using and what they do / accomplish as it relates to your goals. What operating systems do these tools run on? Do they have special requirements in terms of computing hardware? What are the licensing terms? If the software is commercial, what sort of funds will be necessary to license their use?
-
-Computing needs -- What are your estimates of requirements of disk space, memory, CPU time? Can it run on a laptop? Can it run on a workstation in your lab? Does it need to run on a cluster? Does it need GPUs?
-
 #Maps
 Right now I am trying to map using R. In R I am using the package ggmap which pulls Google Earth images.
 
